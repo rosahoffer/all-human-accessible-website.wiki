@@ -37,9 +37,17 @@ Ook heb ik aangeleverde content van de opdrachtgever verwerkt in de website. Bij
 
 ***
 
+* Ik heb alle veranderingen gepusht naar GitHub en de pagina staat online via GitHub Pages.
+
+* Ik heb de link van de website naar de opdrachtgever gestuurd, zodat ze live mee kunnen kijken naar mijn aanpassingen.
+
 ### Testen
 
 ***
+
+Na alle aanpassingen heb ik nogmaals alle accessibility checks gedaan. De tab focust de juiste elementen in de juiste volgorde. En de screenreader werkt ook!
+
+Ook heb ik de link geopend op verschillende schermen, zoals: mobiel, laptop en desktop. en in verschillende browsers zoals: Chrome, Safari en FireFox
 
 
 
